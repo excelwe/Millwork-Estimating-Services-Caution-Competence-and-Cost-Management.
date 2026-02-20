@@ -1,6 +1,6 @@
 <b>Introduction </b><span style="font-weight: 400;"> </span>
 
-<span style="font-weight: 400;">The Millwork estimating services are needed in the construction and design projects where custom woodwork is to be carried out. It can be applied in cabinetry and doors, decorative trim, and paneling where precise estimates </span><a href="https://msbestimating.com/millwork-estimatingservices/"><span style="font-weight: 400;">millwork estimating services</span></a><span style="font-weight: 400;"> help the contractors, architects, and designers to plan efficiently, manage the cost, and produce quality output. The services make budgeting, procurement and scheduling transparent and therefore they are invaluable in the modern competitive industry.  </span>
+<span style="font-weight: 400;">The Millwork estimating services are needed in the construction and design projects where custom woodwork is to be carried out. It can be applied in cabinetry and doors, decorative trim, and paneling where precise estimates </span><a href="https://msbestimating.com/millwork-estimating-services/"><span style="font-weight: 400;">millwork estimating services</span></a><span style="font-weight: 400;"> help the contractors, architects, and designers to plan efficiently, manage the cost, and produce quality output. The services make budgeting, procurement and scheduling transparent and therefore they are invaluable in the modern competitive industry.  </span>
 
 &nbsp;
 
